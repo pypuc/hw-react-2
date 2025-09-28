@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/hw-react-2/static/css/main.e6c13ad2.css",
+    "main.js": "/hw-react-2/static/js/main.8efa49e5.js",
+    "index.html": "/hw-react-2/index.html",
+    "main.e6c13ad2.css.map": "/hw-react-2/static/css/main.e6c13ad2.css.map",
+    "main.8efa49e5.js.map": "/hw-react-2/static/js/main.8efa49e5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.8efa49e5.js"
+  ]
+}
